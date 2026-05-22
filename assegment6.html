@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devoir 6 - structure de site </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: aliceblue;
+            text-align: justify;
+            line-height: 1.6;
+            font-size: 13px;
+            color: black;
+        }
+
+        header {
+
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #fff;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 28px;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+
+        .contenair {
+            max-width: 80%;
+            margin: auto;
+            background-color: #ffffff;
+
+        }
+
+        nav {
+            background-color: palevioletred;
+            display: flex;
+            padding: 0 10px;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex: 1;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 8px 18px;
+            color: white;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        nav ul li :hover {
+            background-color: pink;
+        }
+
+        nav ul li.active a {
+            background-color: rgb(117, 98, 104);
+        }
+
+        .nav-search {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            margin-left: auto;
+        }
+
+        .nav-search button {
+            padding: 4px 7px;
+            background-color: rgb(107, 40, 62);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 12px;
+            cursor: pointer;
+        }
+
+        .main-layout {
+            border-bottom: 10px solid #ccc;
+            display: flex;
+            gap: 0;
+            max-width: 100%;
+            padding: 16px 18px;
+        }
+
+        .article-content {
+            flex: 3;
+            border-right: 5px solid #ccc;
+            padding: 16px 18px;
+
+        }
+
+        .article-content h2 {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 20px;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body style="background-color: #ccc;">
+    <!-- ici c'est notre entete-->
+    <center>
+        <header>
+            <h1> <em>EN TETE </em></h1>
+        </header>
+    </center>
+
+    <div class="contenair">
+        <nav class="navbar">
+
+            <ul class="nav-link">
+                <li class="active "><a href="#">HOME </a></li>
+                <li><a href="#">TEAM </a></li>
+                <li><a href="#">PROJET </a></li>
+                <li> <a href="#">CONTACT </a></li>
+            </ul>
+            <div class="nav-search">
+                <input type="text" placeholder=" ... search">
+                <button class="button">GO</button>
+            </div>
+        </nav>
+
+        <!-- two colum layout-->
+
+        <div class="main-layout">
+            <div class="article-content">
+                <h2>Ma ville natale </h2>
+                <p> Ici, je vais vous parler de ma ville natale, la prestigieuse ville de Mbouda, située dans la région
+                    de l'Ouest du Cameroun. Mbouda, capitale du département des Hauts-Plateaux, est une ville qui se
+                    distingue par son riche patrimoine culturel, son accueil chaleureux et sa position géographique
+                    idéale. Entourée de montagnes verdoyantes, elle bénéficie d'un climat tempéré agréable qui en fait
+                    une destination prisée pour ceux qui cherchent à s'évader dans la nature tout en restant proches des
+                    grandes villes.
+
+                    La ville est également réputée pour son marché dynamique où l'on peut découvrir des produits locaux
+                    typiques, des artisanats traditionnels et une cuisine savoureuse. Mbouda est un lieu de rencontre de
+                    diverses cultures et communautés, créant ainsi une atmosphère cosmopolite et chaleureuse.
+                </p>
+                <h3> les traditions </h3>
+                <p> Ici, on va parler de la particularité des pratiques ancestrales de mon village. Mon village, riche
+                    en histoire et en traditions, est un lieu où les pratiques ancestrales sont toujours vivantes et
+                    respectées. Ces coutumes, transmises de génération en génération, sont un pilier de notre identité
+                    culturelle et de notre manière de vivre au quotidien.
+
+                    L'une des pratiques les plus significatives dans mon village est le culte des ancêtres. Cette
+                    tradition vénère nos ancêtres et les esprits protecteurs de la communauté. Des cérémonies sont
+                    organisées régulièrement, où les habitants rendent hommage à leurs ancêtres, demandent des
+                    bénédictions et assurent la continuité de la prospérité du village. Ces rites sont accompagnés de
+                    chants, de danses et de sacrifices rituels.</p>
+                <h3> Les plats traditionels</h3>
+                <p> Ici, nous allons parler des plats traditionnels de ma communauté et de la vulgarisation culturelle
+                    de celle-ci. La cuisine de ma communauté est un véritable reflet de notre histoire, de nos
+                    traditions et de notre manière de vivre. Chaque plat est une histoire racontée à travers les
+                    ingrédients locaux, les saveurs uniques et les techniques de préparation transmises de génération en
+                    génération.
+
+                    Parmi les plats les plus emblématiques, on retrouve le ndolé, un mets à base de feuilles de ndolé
+                    cuites avec de la viande, des crevettes et des arachides, un véritable symbole de la richesse
+                    culinaire camerounaise. Il y a aussi le gari fort, un plat à base de semoule de manioc, souvent
+                    accompagné de sauce tomate et de viande, qui est très populaire dans les repas familiaux. Le poulet
+                    DG, une spécialité savoureuse composée de poulet mijoté avec des légumes, des plantains et des
+                    épices, est également un </p>
+                <p> Ici, nous allons parler des plats traditionnels de ma communauté et de la vulgarisation culturelle
+                    de celle-ci. La cuisine de ma communauté est un véritable reflet de notre histoire, de nos
+                    traditions et de notre manière de vivre. Chaque plat est une histoire racontée à travers les
+                    ingrédients locaux, les saveurs uniques et les techniques de préparation transmises de génération en
+                    génération.
+
+                    Parmi les plats les plus emblématiques, on retrouve le ndolé, un mets à base de feuilles de ndolé
+                    cuites avec de la viande, des crevettes et des arachides, un véritable symbole de la richesse
+                    culinaire camerounaise. Il y a aussi le gari fort, un plat à base de semoule de manioc, souvent
+                    accompagné de sauce tomate et de viande, qui est très populaire dans les repas familiaux. Le poulet
+                    DG, une spécialité savoureuse composée de poulet mijoté avec des légumes, des plantains et des
+                    épices, est également un </p>
+            </div>
+
+            <!--sidebar-->
+            <div="side-bar">
+                <h3> En <br> RELATED </h3>
+                <ul>
+                    <li><a href="#"></a> link one</li>
+                    <li><a href="#"> </a> Link two</li>
+                    <li><a href="#"></a> link three</li>
+                    <li><a href="#"></a> link four</li>
+
+        </div>
+        <footer>
+            <p> &copy; 2026 TCHIANPI GUYLENE LAURIANE All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+
+</html>
